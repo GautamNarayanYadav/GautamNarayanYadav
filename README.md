@@ -1,14 +1,23 @@
-- 👋 Hi, I’m @GautamNarayanYadav
-- 👀 I’m interested in Front-End & Back-End Web Development using HTML, CSS, JavaScript, Python, Django And MySql
-- 💞️ I’m looking for Job.
-- 📫 How to reach me ...
-   Email : imgautamyadav@gmai.com
-   linkedin : https://www.linkedin.com/in/gautam-yadav-a142681b8/
-   Mobile : 7688905718
-   Resume Portfolio  [GNY Resume.pdf](https://github.com/GautamNarayanYadav/GautamNarayanYadav/files/7770374/GNY.Resume.pdf)
-   My Portfolio site : http://imgautamyadav.pythonanywhere.com/
+# Hi, I'm Gautam Yadav 👋
 
-<!---
-GautamNarayanYadav/GautamNarayanYadav is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Python / Django Developer** with 5 years of experience building REST APIs and web applications.
+
+Currently developing HRMS modules for attendance, leave and payroll at **The Walsons Group**.
+
+### Core Skills
+Python · Django · Django REST Framework · REST APIs · PostgreSQL · MySQL · SQL · Celery · Redis · Pandas
+
+### Tools
+Git · Postman · Linux
+
+### Projects
+- **HR Management System** — Attendance, leave and payroll APIs (The Walsons Group)
+- **Hospital Visitor Management System** — Django web application (Splice Global)
+- **Kalparigi Tea** — Portfolio website (Splice Global)
+
+### Connect
+- 🌐 Portfolio: https://gautamyadav-portfolio.netlify.app/
+- 💼 LinkedIn: https://in.linkedin.com/in/gautam-yadav-a142681b8
+- 📧 Email: gautam2025yadav@gmail.com
+
+📍 Madhubani, Bihar, India · Open to Remote / Hybrid roles
